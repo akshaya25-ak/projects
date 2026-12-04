@@ -1,0 +1,33 @@
+.skills-card{
+    max-width: 360px;
+    margin: 40px auto;
+    padding: 24px;
+    background-color: #1e1e1e  ;
+    color:#f3105f;
+    border-radius: 12px;
+
+}
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    gap:10px;
+}
+.skill-item{
+    background-color: #4f4949;
+    color: burlywood;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+.skill-wide{
+    grid-column: span 2;
+
+}
+@media(max-width:600px){
+    .skills-grid{
+        grid-template-columns: 1fr;
+    }
+    .skill-wide{
+        grid-column: span 1;
+    }
+}
